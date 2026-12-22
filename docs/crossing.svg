@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="name desc">
+  <title id="name">Length on each side of the center line</title>
+  <desc id="desc">A diagonal from negative one, zero to two, four crosses x equals zero one third of the way. A vertical segment continues to two, six. The right share of total length is 16 over 21.</desc>
+  <rect width="760" height="300" fill="#fbfaf5"/>
+  <rect x="155" y="16" width="184" height="268" fill="#fae9c5"/>
+  <path d="M155 16V284" fill="none" stroke="#917c53" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <path d="M116 262L155 210" fill="none" stroke="#566a78" stroke-width="5" stroke-linecap="round"/>
+  <path d="M155 210L233 106V28" stroke="#006e5c" stroke-width="5" stroke-linejoin="round" fill="none"/>
+  <g fill="#142f34">
+    <circle cx="116" cy="262" r="5"/>
+    <circle cx="233" cy="106" r="5"/>
+    <circle cx="233" cy="28" r="5"/>
+    <circle cx="155" cy="210" r="5"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#142f34">
+    <text x="102" y="32">x = 0</text>
+    <text x="48" y="268">(-1, 0)</text>
+    <text x="69" y="211">(0, 4/3)</text>
+    <text x="249" y="111">(2, 4)</text>
+    <text x="249" y="34">(2, 6)</text>
+    <g fill="#006e5c" font-weight="bold">
+      <text x="249" y="73">2</text>
+      <text x="210" y="173">10/3</text>
+      <text x="89" y="235" fill="#566a78">5/3</text>
+    </g>
+    <text x="382" y="59" font-family="Georgia,serif" font-size="27" font-weight="bold">A seven-unit path</text>
+    <text x="382" y="106">Left of center</text>
+    <text x="700" y="106" text-anchor="end">5/3</text>
+    <text x="382" y="145">Right of center</text>
+    <text x="700" y="145" text-anchor="end">10/3 + 2 = 16/3</text>
+    <path d="M382 167H700" stroke="#c5ceca"/>
+    <text x="382" y="202" font-size="18" font-weight="bold">Right share</text>
+    <text x="700" y="202" text-anchor="end" font-size="18" fill="#006e5c" font-weight="bold">16/21 = 76.19%</text>
+    <rect x="382" y="229" width="318" height="12" fill="#006e5c"/>
+    <rect x="382" y="229" width="75.7143" height="12" fill="#566a78"/>
+  </g>
+</svg>
